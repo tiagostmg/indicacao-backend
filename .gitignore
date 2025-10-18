@@ -1,0 +1,63 @@
+# Arquivo gerado por https://www.toptal.com/developers/gitignore/api/node,typescript
+# Editado e comentado para projetos Fastify
+
+### Dependências ###
+# A pasta node_modules contém todas as dependências do projeto.
+# Ela é recriada com 'npm install' ou 'yarn install' e não deve ser versionada.
+node_modules/
+
+### Arquivos de Build ###
+# Pasta onde o TypeScript compila para JavaScript. O nome pode variar.
+# Se você usa um nome diferente de 'dist', troque abaixo.
+dist/
+build/
+.tsbuildinfo
+
+### Arquivos de Log ###
+# Arquivos de log gerados pela aplicação ou pelo npm.
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+### Arquivos de Ambiente ###
+# NUNCA versione arquivos de ambiente! Eles contêm senhas e chaves de API.
+# Crie um arquivo .env.example com as variáveis vazias e versione-o.
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+### Bancos de Dados Locais ###
+# Arquivos de banco de dados usados para desenvolvimento local.
+# Pela sua imagem, você está usando um arquivo SQLite.
+*.sqlite
+*.sqlite3
+
+### Arquivos de Sistema Operacional ###
+# Arquivos gerados pelo macOS, Windows e Linux.
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Arquivos de IDEs e Editores ###
+# Configurações específicas do seu ambiente de desenvolvimento.
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+### Arquivos de Teste ###
+# Relatórios de cobertura de testes.
+coverage/
+.nyc_output/
+
+# Fim
